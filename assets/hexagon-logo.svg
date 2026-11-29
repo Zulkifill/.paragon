@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="t d">
+<title id="t">HEXAGON</title><desc id="d">HEXAGON corporate mark and wordmark in navy and cyan.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d3157"/><stop offset=".55" stop-color="#087aa5"/><stop offset="1" stop-color="#35c9e7"/></linearGradient></defs>
+<g transform="translate(20 18)" fill="none" stroke="url(#g)" stroke-width="12" stroke-linejoin="bevel">
+<path d="M70 5 126 37 126 101 70 133 14 101 14 37Z"/>
+<path d="M70 5 70 36 100 53 100 87 70 104 42 88 42 53 70 36"/>
+<path d="M126 37 99 53 70 36 70 5"/>
+<path d="M126 101 99 85 99 53 126 37"/>
+<path d="M70 133 70 103 99 86 126 101"/>
+<path d="M14 101 42 85 70 103 70 133"/>
+<path d="M14 37 42 53 42 85 14 101"/>
+</g>
+<text x="190" y="124" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" letter-spacing="7" fill="#12365b">HEXAGON</text>
+</svg>
